@@ -1,4 +1,4 @@
-# Exploring DHA Content in Foods
+# DHA in Foods: A Comparative Analysis of the Richest Dietary Sources
 
 ## Project Overview
 
