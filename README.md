@@ -69,6 +69,15 @@ dha-in-foods-analysis/
 │
 ├── DHA_in_Foods_Comparative_Analysis.ipynb
 │
+├── useable_data/
+│   ├── Matvaretabellen — Norway/
+│   │   ├── foods.json
+│   │   └── food-groups.json
+│   │
+│   └── FOODfiles 2024 — New Zealand/
+│       ├── Unabridged DATA.FT.xlsx
+│       └── NAME.FT.xlsx
+│
 ├── processed_data/
 │   ├── new_zealand_dha.csv
 │   └── norway_dha.csv
@@ -88,20 +97,67 @@ dha-in-foods-analysis/
 - **Matplotlib** – data visualization
 - **Seaborn** – statistical data visualization
 
+
 ## How to Run
 
-1. Clone or download this repository.
-2. Ensure that Python and Jupyter Notebook are installed.
+### A. Reproduce the Analysis
+
+The Jupyter Notebook uses the processed CSV datasets already included in the repository. The data extraction script does not need to be executed to reproduce the analysis.
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/tsvvladimirova/dha-in-foods-analysis.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd dha-in-foods-analysis
+   ```
+
 3. Install the required Python libraries:
 
    ```bash
-   pip install pandas numpy matplotlib seaborn openpyxl
+   pip install -r requirements.txt
    ```
 
-4. Open `DHA_in_Foods_Comparative_Analysis.ipynb` in Jupyter Notebook or JupyterLab.
-5. Run the notebook cells sequentially.
+4. Start Jupyter Notebook or JupyterLab from the project root directory:
 
-The processed datasets are included in the repository. The original source files are available through the official links provided in the Data Sources section.
+   ```bash
+   jupyter notebook
+   ```
+
+5. Open `DHA_in_Foods_Comparative_Analysis.ipynb`.
+
+6. Run all notebook cells sequentially.
+
+The notebook loads the following processed datasets directly from the `processed_data/` directory:
+
+- `norway_dha.csv`
+- `new_zealand_dha.csv`
+
+### B. Optional: Reviewing the Data Loading Process
+
+This section is provided exclusively for assessment purposes. It allows the evaluator to review how the original food composition databases were downloaded, how the relevant source files were selected, and how the data extraction and preparation process was implemented as part of the student's work.
+
+The repository includes the selected source files in the `useable_data/` directory, along with the Python script (`src/data_loading.py`) used to extract the relevant DHA records and generate the processed CSV datasets.
+
+If the evaluator wishes to examine and assess this part of the student's work, the data extraction process can be executed as follows:
+
+1. Make sure the selected source files are available in the `useable_data/` directory, following the repository structure.
+2. From the project root directory, run:
+
+   ```bash
+   python src/data_loading.py
+   ```
+
+3. The script processes the selected source files and generates the following CSV datasets in `processed_data/`:
+
+   - `norway_dha.csv`
+   - `new_zealand_dha.csv`
+
+**Important:** Executing this script is entirely optional and is not required to reproduce the Jupyter Notebook analysis. The processed CSV datasets are already included in the repository. This additional procedure is intended solely to demonstrate the student's data loading, selection, extraction, and preparation work and to allow the evaluator to assess this stage of the project.
 
 ## Limitations
 
