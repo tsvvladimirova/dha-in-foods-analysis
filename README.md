@@ -64,29 +64,32 @@ The analysis distinguishes between all analytical records and records with posit
 
 ## Repository Structure
 
-```text
 dha-in-foods-analysis/
 │
 ├── DHA_in_Foods_Comparative_Analysis.ipynb
+├── README.md
+├── requirements.txt
+├── .gitignore
 │
 ├── useable_data/
 │   ├── Matvaretabellen — Norway/
 │   │   ├── foods.json
-│   │   └── food-groups.json
+│   │   ├── food-groups.json
+│   │   ├── nutrients.json
+│   │   └── sources.json
 │   │
 │   └── FOODfiles 2024 — New Zealand/
-│       ├── Unabridged DATA.FT.xlsx
-│       └── NAME.FT.xlsx
+│       ├── Data Provenance Description.xlsx
+│       ├── NAME.FT.xlsx
+│       ├── Unabridged CODE.FT.xlsx
+│       └── Unabridged DATA.FT.xlsx
 │
 ├── processed_data/
 │   ├── new_zealand_dha.csv
 │   └── norway_dha.csv
 │
-├── src/
-│   └── data_loading.py
-│
-└── README.md
-```
+└── src/
+    └── data_loading.py
 
 ## Tools and Technologies
 
