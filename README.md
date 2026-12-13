@@ -64,6 +64,7 @@ The analysis distinguishes between all analytical records and records with posit
 
 ## Repository Structure
 
+```text
 dha-in-foods-analysis/
 │
 ├── DHA_in_Foods_Comparative_Analysis.ipynb
@@ -90,7 +91,7 @@ dha-in-foods-analysis/
 │
 └── src/
     └── data_loading.py
-
+```
 ## Tools and Technologies
 
 - **Python** – data processing and analysis
