@@ -99,8 +99,6 @@ dha-in-foods-analysis/
 - **Pandas** – data manipulation and cleaning
 - **NumPy** – numerical operations
 - **Matplotlib** – data visualization
-- **Seaborn** – statistical data visualization
-
 
 ## How to Run
 
