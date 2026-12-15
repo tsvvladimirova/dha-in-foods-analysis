@@ -1,5 +1,5 @@
-pandas
-matplotlib
-openpyxl
-jupyter
-numpy
+pandas==3.0.3
+matplotlib==3.11.0
+openpyxl==3.1.5
+jupyter==1.1.1
+numpy==2.4.6
